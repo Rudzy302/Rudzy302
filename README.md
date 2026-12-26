@@ -1,13 +1,27 @@
 # Oscar David Ruiz Saez
 
-Soy estudiante de último año de Ingeniería de Sistemas y desarrollador Full-Stack. No me caso con un solo lenguaje ni framework: me adapto rápido a la tecnología que pida el problema, apoyándome en herramientas de IA para construir, depurar y entregar más rápido.
+Desarrollador Full-Stack | Ingeniería de Sistemas
 
-Me muevo cómodo entre desarrollo web y de escritorio, bases de datos y administración de servidores en Linux. Además trabajo bastante con IA: desarrollo de agentes, chatbots y despliegue de modelos locales (**Ollama**, **gemma.cpp**, **Hermes**) para automatizar tareas y armar herramientas útiles.
+Construyo aplicaciones web, de escritorio y servicios backend. Actualmente desarrollo **MedianteCel**, un sistema ERP/CRM para gestión de ventas, inventario y servicio técnico de telefonía, además de herramientas interactivas en tiempo real para streaming.
 
-Abajo en los repositorios fijados puedes ver parte de lo que he ido construyendo.
+## Stack
 
-**Contacto:** [LinkedIn](https://www.linkedin.com/in/david-ruyz-275812184/) · rudzy302@gmail.com
+- **Backend:** TypeScript, Node.js, NestJS, Python
+- **Frontend:** React, HTML/CSS
+- **Bases de datos:** PostgreSQL, SQL
+- **Infraestructura:** Linux (Ubuntu), Docker, Git, administración de servidores y redes
+- **IA & Automatización:** Agentes de IA, chatbots, LLMs locales (Ollama, gemma.cpp, Hermes) e integración de APIs
+
+## Proyectos principales
+
+- **MedianteCel:** Plataforma de gestión comercial y seguimiento técnico (diagnóstico, inventario, notificaciones y nómina).
+- **Herramientas para streaming:** Widgets interactivos y lógica en tiempo real integrada con APIs de Twitch.
+
+## Contacto
+
+- **LinkedIn:** [linkedin.com/in/david-ruyz-275812184](https://www.linkedin.com/in/david-ruyz-275812184/)
+- **Correo:** rudzy302@gmail.com
 
 ---
 
-![Stack](https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,react,py,java,html,css,postgres,docker,linux,git,github,vscode&perline=8)
+![Stack](https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,py,postgres,docker,linux,git)
