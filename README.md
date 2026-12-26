@@ -1,24 +1,22 @@
-# Hola, soy David Ruiz 👋
+# David Ruiz
 
-Estudiante de último año de **Ingeniería de Sistemas** enfocado en desarrollo **Full-Stack**, automatización, análisis de datos e infraestructura. Me gusta resolver problemas reales construyendo soluciones de punta a punta: desde aplicaciones web y de escritorio hasta despliegue en servidores Linux.
+Desarrollador Full-Stack | Ingeniería de Sistemas
 
----
+Construyo aplicaciones web, de escritorio y servicios backend. Actualmente desarrollo **MedianteCel**, un sistema ERP/CRM para gestión de ventas, inventario y servicio técnico de telefonía, además de herramientas interactivas en tiempo real para streaming.
 
-### 🛠️ Stack y Herramientas
-- **Desarrollo Web & Backend:** TypeScript, Node.js, NestJS, React, Python
-- **Bases de Datos & Datos:** PostgreSQL, SQL, Pandas, Scikit-learn
-- **Infraestructura & DevOps:** Linux (Ubuntu), Docker, Git, GitHub, administración de servidores y redes
-- **Flujo de trabajo:** Integración de APIs, automatización y desarrollo asistido por IA
+## Stack
 
----
+- **Backend:** TypeScript, Node.js, NestJS, Python
+- **Frontend:** React, HTML/CSS
+- **Bases de datos:** PostgreSQL, SQL
+- **Infraestructura:** Linux (Ubuntu), Docker, Git, administración de servidores y redes
 
-### 🚀 En qué estoy enfocado ahora
-- Construyendo software de gestión para ventas y servicio técnico (**MedianteCel**).
-- Desarrollando integraciones en tiempo real y herramientas interactivas para streaming.
-- Explorando arquitectura de sistemas, automatización con LLMs y análisis de datos.
+## Proyectos principales
 
----
+- **MedianteCel:** Plataforma de gestión comercial y seguimiento técnico (diagnóstico, inventario, notificaciones y nómina).
+- **Herramientas para streaming:** Widgets interactivos y lógica en tiempo real integrada con APIs de Twitch.
 
-### 📫 Contacto
+## Contacto
 
+- **LinkedIn:** [linkedin.com/in/david-ruyz-275812184](https://www.linkedin.com/in/david-ruyz-275812184/)
 - **Correo:** rudzy302@gmail.com
