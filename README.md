@@ -19,7 +19,7 @@ Construyo aplicaciones web, de escritorio y servicios backend. Actualmente desar
 
 ## Contacto
 
-- **LinkedIn:** [linkedin.com/in/david-ruyz-275812184](https://www.linkedin.com/in/david-ruyz-275812184/)
+- **LinkedIn:** [https://www.linkedin.com/in/oscar-david-ruiz-saez-275812184/](https://www.linkedin.com/in/oscar-david-ruiz-saez-275812184/)
 - **Correo:** rudzy302@gmail.com
 
 ---
