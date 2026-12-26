@@ -20,3 +20,7 @@ Construyo aplicaciones web, de escritorio y servicios backend. Actualmente desar
 
 - **LinkedIn:** [linkedin.com/in/david-ruyz-275812184](https://www.linkedin.com/in/david-ruyz-275812184/)
 - **Correo:** rudzy302@gmail.com
+
+---
+
+![Stack](https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,py,postgres,docker,linux,git)
