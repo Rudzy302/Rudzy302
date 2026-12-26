@@ -1,26 +1,12 @@
 # Oscar David Ruiz Saez
 
-Ingeniería de Sistemas | Desarrollador Full-Stack & Automatización con IA
+Soy estudiante de último año de Ingeniería de Sistemas y desarrollador Full-Stack. No me caso con un solo lenguaje ni framework: me adapto rápido a la tecnología que pida el problema, apoyándome en herramientas de IA para construir, depurar y entregar más rápido.
 
-Desarrollo software de punta a punta adaptándome rápido a cualquier stack mediante flujos de trabajo asistidos por IA. Construyo aplicaciones web, de escritorio, servicios backend y despliegues de modelos de lenguaje locales para automatización y análisis.
+Me muevo cómodo entre desarrollo web y de escritorio, bases de datos y administración de servidores en Linux. También me gusta mucho cacharrear e integrar modelos de IA locales (**Ollama**, **gemma.cpp**, **Hermes**) para automatizar tareas y armar herramientas útiles.
 
-## Stack y Enfoque
+Abajo en los repositorios fijados puedes ver parte de lo que he ido construyendo.
 
-- **IA & LLMs Locales:** Despliegue e inferencia local (`Ollama`, `gemma.cpp`, `Hermes`), integración de APIs de IA, RAG y automatización de flujos.
-- **Desarrollo Full-Stack:** TypeScript, JavaScript, Node.js, NestJS, React, Python, Java.
-- **Datos & Bases de Datos:** PostgreSQL, SQL, Pandas, Scikit-learn.
-- **Infraestructura & Redes:** Linux (Ubuntu), Docker, Git, administración de servidores, VoIP y redes.
-
-## Proyectos principales
-
-- **MedianteCel:** Plataforma ERP/CRM para gestión comercial y servicio técnico de telefonía (diagnóstico, inventario, notificaciones y nómina).
-- **Herramientas interactivas y automatización:** Widgets en tiempo real integrados con APIs de Twitch, bots y utilidades impulsadas por IA.
-- **Infraestructura y servidores:** Administración de entornos Linux, despliegue de servicios y desarrollo de plugins en Java.
-
-## Contacto
-
-- **LinkedIn:** [linkedin.com/in/david-ruyz-275812184](https://www.linkedin.com/in/david-ruyz-275812184/)
-- **Correo:** rudzy302@gmail.com
+**Contacto:** [LinkedIn](https://www.linkedin.com/in/david-ruyz-275812184/) · rudzy302@gmail.com
 
 ---
 
