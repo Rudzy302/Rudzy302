@@ -1,4 +1,4 @@
-# David Ruiz
+# Oscar David Ruiz Saez
 
 Desarrollador Full-Stack | Ingeniería de Sistemas
 
