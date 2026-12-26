@@ -1,20 +1,21 @@
 # Oscar David Ruiz Saez
 
-Desarrollador Full-Stack | Ingeniería de Sistemas
+Ingeniería de Sistemas | Desarrollador Full-Stack & Automatización con IA
 
-Construyo aplicaciones web, de escritorio y servicios backend. Actualmente desarrollo **MedianteCel**, un sistema ERP/CRM para gestión de ventas, inventario y servicio técnico de telefonía, además de herramientas interactivas en tiempo real para streaming.
+Desarrollo software de punta a punta adaptándome rápido a cualquier stack mediante flujos de trabajo asistidos por IA. Construyo aplicaciones web, de escritorio, servicios backend y despliegues de modelos de lenguaje locales para automatización y análisis.
 
-## Stack
+## Stack y Enfoque
 
-- **Backend:** TypeScript, Node.js, NestJS, Python
-- **Frontend:** React, HTML/CSS
-- **Bases de datos:** PostgreSQL, SQL
-- **Infraestructura:** Linux (Ubuntu), Docker, Git, administración de servidores y redes
+- **IA & LLMs Locales:** Despliegue e inferencia local (`Ollama`, `gemma.cpp`, `Hermes`), integración de APIs de IA, RAG y automatización de flujos.
+- **Desarrollo Full-Stack:** TypeScript, JavaScript, Node.js, NestJS, React, Python, Java.
+- **Datos & Bases de Datos:** PostgreSQL, SQL, Pandas, Scikit-learn.
+- **Infraestructura & Redes:** Linux (Ubuntu), Docker, Git, administración de servidores, VoIP y redes.
 
 ## Proyectos principales
 
-- **MedianteCel:** Plataforma de gestión comercial y seguimiento técnico (diagnóstico, inventario, notificaciones y nómina).
-- **Herramientas para streaming:** Widgets interactivos y lógica en tiempo real integrada con APIs de Twitch.
+- **MedianteCel:** Plataforma ERP/CRM para gestión comercial y servicio técnico de telefonía (diagnóstico, inventario, notificaciones y nómina).
+- **Herramientas interactivas y automatización:** Widgets en tiempo real integrados con APIs de Twitch, bots y utilidades impulsadas por IA.
+- **Infraestructura y servidores:** Administración de entornos Linux, despliegue de servicios y desarrollo de plugins en Java.
 
 ## Contacto
 
@@ -23,4 +24,4 @@ Construyo aplicaciones web, de escritorio y servicios backend. Actualmente desar
 
 ---
 
-![Stack](https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,py,postgres,docker,linux,git)
+![Stack](https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,react,py,java,html,css,postgres,docker,linux,git,github,vscode&perline=8)
