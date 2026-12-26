@@ -24,4 +24,4 @@ Construyo aplicaciones web, de escritorio y servicios backend. Actualmente desar
 
 ---
 
-![Stack](https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,py,postgres,docker,linux,git)
+![Stack](https://skillicons.dev/icons?i=ts,js,py,java,nodejs,nestjs,express,react,tailwind,vite,electron,html,css,postgres,mysql,sqlite,prisma,docker,linux,ubuntu,nginx,bash,git,github,postman,vscode,cloudflare&perline=9)
